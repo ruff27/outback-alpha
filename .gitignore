@@ -1,0 +1,31 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+logs/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment files
+server/.env
+web/.env
+.env
+
+# IDE files
+.vscode/
+.idea/
+
+# Dependency directories
+bower_components/
+jspm_packages/
+
+# Misc
+*.swp
+*.swo
